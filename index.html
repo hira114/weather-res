@@ -1,0 +1,103 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather App</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="weather-card">
+
+<h1>Weather App</h1>
+
+<p class="subtitle">
+Check Real-Time Weather Updates
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Enter City Name">
+
+<button onclick="getWeather()">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+</div>
+
+<div class="weather-data">
+
+<div class="weather-icon">
+
+<i id="weatherIcon"
+class="fa-solid fa-cloud"></i>
+
+</div>
+
+<h2 id="cityName">
+Search Any City
+</h2>
+
+<h1 id="temperature">
+31°C
+</h1>
+
+<p id="description">
+Weather Condition
+</p>
+
+<p id="feelsLike">
+Feels Like 33°C
+</p>
+
+<div class="details">
+
+<div class="detail-box">
+<i class="fa-solid fa-droplet"></i>
+<h4>Humidity</h4>
+<p id="humidity">108%</p>
+</div>
+
+<div class="detail-box">
+<i class="fa-solid fa-wind"></i>
+<h4>Wind</h4>
+<p id="wind">78 km/h</p>
+</div>
+
+<div class="detail-box">
+<i class="fa-solid fa-eye"></i>
+<h4>Visibility</h4>
+<p id="visibility">12 km</p>
+</div>
+
+<div class="detail-box">
+<i class="fa-solid fa-gauge"></i>
+<h4>Pressure</h4>
+<p id="pressure">102 hPa</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="./js.js"></script>
+
+</body>
+</html>
